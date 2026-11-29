@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Math 7 Reviewer · Second Trimester</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1d2433;--mu:#5b6478;--bd:#dde2ee;--ac:#3b5bdb;--acx:#fff;--ok:#1f8a4c;--okb:#e3f6ea;--no:#c0392b;--nob:#fdeceb;--sel:#e7ecff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10131c;--card:#1a1f2c;--tx:#e9ecf5;--mu:#9aa3b8;--bd:#2d3447;--ac:#7c96ff;--acx:#0b1020;--ok:#5fd08a;--okb:#14301f;--no:#ff7d70;--nob:#3a1b1a;--sel:#232b49;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10131c;--card:#1a1f2c;--tx:#e9ecf5;--mu:#9aa3b8;--bd:#2d3447;--ac:#7c96ff;--acx:#0b1020;--ok:#5fd08a;--okb:#14301f;--no:#ff7d70;--nob:#3a1b1a;--sel:#232b49;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+.wrap{max-width:680px;margin:0 auto;padding:14px}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+h1{font-size:1.15rem;margin:0}
+.sub{color:var(--mu);font-size:.85rem}
+button{font:inherit;color:inherit;cursor:pointer}
+.ic{background:var(--card);border:1px solid var(--bd);border-radius:10px;min-width:44px;min-height:44px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:10px 0}
+details.card{padding:0}
+summary{padding:13px 14px;font-weight:600;cursor:pointer;min-height:48px}
+details .in{padding:0 14px 14px}
+.ex{background:var(--sel);border-radius:10px;padding:8px 10px;margin:8px 0}
+.btn{background:var(--ac);color:var(--acx);border:0;border-radius:12px;min-height:50px;padding:0 18px;font-weight:700;width:100%}
+.btn.sec{background:var(--card);color:var(--tx);border:1px solid var(--bd)}
+.row{display:flex;gap:10px}
+.row>*{flex:1}
+.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.15;margin:0 2px;font-style:normal;font-size:.95em}
+.fr i{font-style:normal;padding:0 3px}
+.fr i:first-child{border-bottom:1.5px solid currentColor}
+.ov{display:inline-block;border-top:2px solid currentColor;line-height:1.15;padding:0 1px;margin-left:1px}
+.bar{height:8px;background:var(--bd);border-radius:6px;overflow:hidden}
+.bar>div{height:100%;background:var(--ac);transition:width .25s}
+.q{font-size:1.15rem;margin:6px 0 12px}
+.tag{font-size:.78rem;color:var(--mu);text-transform:uppercase;letter-spacing:.04em}
+.ch{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:var(--card);border:2px solid var(--bd);border-radius:12px;padding:10px 12px;margin:8px 0;min-height:52px;font-size:1.05rem}
+.ch b{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:50%;background:var(--sel)}
+.ch.sel{border-color:var(--ac);background:var(--sel)}
+.ch.ok{border-color:var(--ok);background:var(--okb)}
+.ch.bad{border-color:var(--no);background:var(--nob)}
+.fb{border-radius:12px;padding:10px 12px;margin:10px 0}
+.fb.ok{background:var(--okb);border:1px solid var(--ok)}
+.fb.bad{background:var(--nob);border:1px solid var(--no)}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;padding:0 14px 14px}
+.map button{min-height:40px;border-radius:8px;border:1px solid var(--bd);background:var(--card)}
+.map .cur{outline:2px solid var(--ac)}
+.map .d{background:var(--sel)}.map .ok{background:var(--okb);border-color:var(--ok)}.map .bad{background:var(--nob);border-color:var(--no)}
+.score{font-size:2.6rem;font-weight:800;text-align:center;margin:4px 0}
+.mid{text-align:center}
+.pill{display:inline-block;padding:4px 12px;border-radius:99px;font-weight:700}
+.pill.ok{background:var(--okb);color:var(--ok)}.pill.bad{background:var(--nob);color:var(--no)}
+.st{margin:10px 0}.st .l{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:3px}
+.rv{border-left:4px solid var(--no);padding-left:10px;margin:14px 0}
+.hide{display:none}
+label.m{display:flex;gap:10px;align-items:flex-start;padding:10px;border:1px solid var(--bd);border-radius:12px;margin:8px 0;cursor:pointer}
+label.m input{margin-top:5px;width:20px;height:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div><h1>🧮 Math 7 Reviewer</h1><div class="sub">Second Trimester · S.Y. 2026–2027</div></div><button class="ic" id="th" aria-label="Toggle theme">🌓</button></header>
+
+<section id="notes">
+<div class="card"><b>Read the notes first.</b> Tap a card to open it. When you’re ready, start. You’ll get instant feedback after every answer. The reviewer has <b>30 multiple-choice questions</b> on the same topics as the exam. Multi-step problems ask only for the final answer.</div>
+
+<details class="card" open><summary>1 · Like fractions (same denominator)</summary><div class="in">Add or subtract the <b>numerators</b>; keep the denominator. Then simplify.
+<div class="ex">[5/12] + [3/12] = [8/12] = [2/3] (divide top and bottom by 4)<br>1 − [2/5] = [5/5] − [2/5] = [3/5]</div>
+An answer like [3/2] is fine as is, or write it as 1[1/2].</div></details>
+
+<details class="card"><summary>2 · Unlike fractions and the LCD</summary><div class="in">The <b>LCD</b> is the least common multiple of the denominators. Rename each fraction, then add or subtract.
+<div class="ex">LCD of [3/4] and [1/6] is 12.<br>[3/4] − [1/5]: LCD = 20 → [15/20] − [4/20] = [11/20]</div></div></details>
+
+<details class="card"><summary>3 · Mixed numbers</summary><div class="in">Change to improper fractions, find the LCD, compute, then change back to a mixed number and simplify.
+<div class="ex">2[1/3] − 1[3/4] = [7/3] − [7/4] = [28/12] − [21/12] = [7/12]<br>3[1/2] − 1[1/3] = [21/6] − [8/6] = [13/6] = 2[1/6]</div></div></details>
+
+<details class="card"><summary>4 · Three or more fractions</summary><div class="in">Use <b>one LCD for all</b> the fractions, then work left to right.
+<div class="ex">[1/3] + [1/4] + [1/6]: LCD 12 → [4/12] + [3/12] + [2/12] = [9/12] = [3/4]<br>[3/4] + [2/3] − [1/2] = [9/12] + [8/12] − [6/12] = [11/12]</div></div></details>
+
+<details class="card"><summary>5 · Rates and the better buy</summary><div class="in">A <b>rate</b> compares two different kinds of quantities (₱96 for 12 pens). A ratio compares like quantities. For the better buy, find the <b>unit price</b> (price ÷ quantity); the lower one wins.
+<div class="ex">A: ₱72 ÷ 6 = ₱12 per pen · B: ₱130 ÷ 10 = ₱13 per pen → A is cheaper.</div></div></details>
+
+<details class="card"><summary>6 · Expenses and savings</summary><div class="in"><b>Fixed expenses</b> stay the same each month (rent, tuition, internet plan). <b>Variable expenses</b> change (food, snacks, load). A savings goal of 12% of income is <b>0.12 × income</b>.</div></details>
+
+<details class="card"><summary>7 · Decimals to fractions</summary><div class="in"><b>Terminating:</b> read the place value, then simplify. 0.35 = [35/100] = [7/20].
+<br><b>Repeating (“let x”):</b> x = 0.{45} (the bar marks the repeating digits, 0.454545…). Multiply by 100 so the repeating part lines up: 100x = 45.{45} Subtract: 99x = 45, so x = [45/99] = [5/11].</div></details>
+
+<details class="card"><summary>8 · Common mistakes</summary><div class="in">✗ Adding numerators <i>and</i> denominators: [3/5] + [1/4] ≠ [4/9].<br>✗ Forgetting to rename fractions to the LCD.<br>✗ Not simplifying, or not converting an improper fraction back to a mixed number.<br><b>Quick check:</b> a sum of positive fractions must be bigger than each addend.</div></details>
+
+<button class="btn" id="go">Start the questions →</button>
+</section>
+
+<section id="quiz" class="hide">
+<div class="card" style="margin-top:0"><div class="row" style="align-items:center"><span class="tag" id="qn" style="flex:none"></span></div><div class="bar" style="margin-top:6px"><div id="pb"></div></div></div>
+<div class="card" id="qc"></div>
+<div class="row"><button class="btn sec" id="bk">← Back</button><button class="btn" id="nx">Next →</button></div>
+<details class="card"><summary>Question map</summary><div class="map" id="map"></div></details>
+</section>
+
+<section id="res" class="hide"></section>
+</div>
+<script>
+const T=["Like fractions","Unlike fractions & LCD","Mixed numbers","Three or more fractions","Word problems & error analysis","Rates & expenses","Decimals to fractions"];
+// [topic, text, choices, correct index, explanation, hints{wrongIndex:text}]
+const Q=[
+[0,"[3/10] + [4/10] =",["[7/10]","[7/20]","[3/25]","[1/10]"],0,"Same denominator: add the numerators (3 + 4 = 7) and keep 10.",{1:"Don’t add the denominators."}],
+[0,"[5/12] + [3/12] in simplest form is",["[8/24]","[1/4]","[8/12]","[2/3]"],3,"[8/12] ÷ 4 = [2/3].",{2:"Correct sum, but it isn’t simplified yet."}],
+[0,"[7/6] + [2/6] in simplest form is",["[5/6]","[3/2]","[3/4]","[1/6]"],1,"[9/6] ÷ 3 = [3/2].",{}],
+[1,"[1/2] + [1/4] =",["[2/6]","[3/8]","[1/4]","[3/4]"],3,"LCD = 4: [2/4] + [1/4] = [3/4].",{0:"You added numerators and denominators separately."}],
+[1,"[1/3] + [2/5] =",["[3/8]","[3/15]","[11/15]","[7/15]"],2,"LCD = 15: [5/15] + [6/15] = [11/15].",{0:"You added numerators and denominators separately."}],
+[1,"What is the LCD of [3/4] and [1/6]?",["24","12","10","2"],1,"The least common multiple of 4 and 6 is 12 (24 is common but not the least).",{0:"24 works, but it isn’t the least common multiple."}],
+[0,"[9/11] − [4/11] =",["[13/11]","[5/22]","[5/11]","[4/11]"],2,"Subtract numerators: 9 − 4 = 5, keep 11.",{0:"That’s adding, not subtracting."}],
+[0,"[7/10] − [3/10] in simplest form is",["[2/5]","[4/10]","[1/5]","[4/20]"],0,"[4/10] ÷ 2 = [2/5].",{1:"Correct difference, but not simplified."}],
+[0,"1 − [2/5] =",["[3/5]","[7/5]","[1/5]","[2/5]"],0,"Write 1 as [5/5]: [5/5] − [2/5] = [3/5].",{1:"That’s adding."}],
+[1,"[2/3] − [1/2] =",["1","[1/3]","[1/6]","[1/2]"],2,"LCD = 6: [4/6] − [3/6] = [1/6].",{1:"You subtracted numerators and denominators separately."}],
+[1,"[3/4] − [1/5] =",["[2/9]","[11/20]","[19/20]","[1/2]"],1,"LCD = 20: [15/20] − [4/20] = [11/20].",{0:"You subtracted numerators and denominators separately."}],
+[1,"[7/8] − [1/4] =",["[6/4]","[3/4]","[1/2]","[5/8]"],3,"[1/4] = [2/8], so [7/8] − [2/8] = [5/8].",{}],
+[5,"Which is a variable expense?",["Food and snacks that change every week","Monthly room rent of ₱2,500","Monthly tuition fee of ₱3,000","Monthly internet plan of ₱500"],0,"Variable expenses change from week to week. The others are fixed amounts.",{}],
+[5,"If the savings goal is 12% of income, which expression gives the savings?",["income ÷ 0.12","0.12 × income","income − 0.12","0.12 × total expenses"],1,"“12% of income” means 0.12 × income.",{}],
+[5,"Which of the following is a rate?",["4 boys : 7 girls","6 chairs : 9 chairs","₱96 for 12 pens","5 red marbles : 8 blue marbles"],2,"A rate compares different kinds of quantities with different units (₱ and pens).",{1:"That compares like things, so it’s a ratio."}],
+[6,"0.35 written as a fraction in simplest form is",["[35/10]","[35/100]","[3/5]","[7/20]"],3,"0.35 = [35/100] = [7/20] (divide by 5).",{1:"Not simplified yet."}],
+[2,"1[1/4] + 2[1/2] =",["3[2/6]","3[1/2]","4[1/4]","3[3/4]"],3,"1[1/4] + 2[1/2] = [5/4] + [10/4] = [15/4] = 3[3/4].",{0:"You added the denominators.",1:"You added the fraction parts without renaming [1/2]."}],
+[2,"3[1/2] − 1[1/3] =",["2[1/5]","2[1/6]","1[5/6]","2[1/3]"],1,"[7/2] − [4/3] = [21/6] − [8/6] = [13/6] = 2[1/6].",{}],
+[2,"2[1/3] − 1[3/4] =",["[5/12]","1[7/12]","[1/12]","[7/12]"],3,"[7/3] − [7/4] = [28/12] − [21/12] = [7/12].",{}],
+[3,"[1/3] + [1/4] + [1/6] =",["[3/13]","[9/12]","[1/2]","[3/4]"],3,"LCD = 12: [4/12] + [3/12] + [2/12] = [9/12] = [3/4].",{0:"You added numerators and denominators separately.",1:"Correct sum, but not simplified."}],
+[3,"[3/4] + [2/3] − [1/2] =",["[4/5]","[23/12]","[1/12]","[11/12]"],3,"LCD = 12: [9/12] + [8/12] − [6/12] = [11/12].",{0:"You added and subtracted tops and bottoms separately.",1:"You added the [1/2] instead of subtracting it."}],
+[4,"Aling Rosa bought [3/5] kg of fish and [1/2] kg of chicken. How many kg of food did she buy in all?",["[4/7] kg","[11/10] kg","[1/10] kg","[4/10] kg"],1,"LCD = 10: [6/10] + [5/10] = [11/10] or 1[1/10] kg.",{0:"You added numerators and denominators separately.",2:"That’s the difference, not the total."}],
+[4,"How many kg more fish than chicken did she buy? ([3/5] kg fish, [1/2] kg chicken)",["[1/3] kg","[11/10] kg","[1/10] kg","[2/5] kg"],2,"[6/10] − [5/10] = [1/10] kg.",{1:"That’s the total, not the difference."}],
+[4,"Mia solved [3/5] + [1/4] = [(3 + 1)/(5 + 4)] = [4/9]. What mistake did she make?",["She added the numerators and the denominators separately instead of using a common denominator.","She should have multiplied the fractions.","She forgot to simplify her answer.","She subtracted instead of adding."],0,"Fractions with unlike denominators need a common denominator first.",{}],
+[4,"What is the correct answer to [3/5] + [1/4]? (LCD = 20)",["[4/9]","[17/20]","[8/20]","[15/20]"],1,"[12/20] + [5/20] = [17/20].",{0:"That is Mia’s incorrect answer."}],
+[4,"Without solving, why can [4/9] not be correct for [3/5] + [1/4]?",["Because [4/9] is not in simplest form.","Because the denominator must stay 5.","Because [4/9] (about 0.44) is less than [3/5] (0.6), but a sum of positive fractions must be greater than each addend.","Because the answer must be a whole number."],2,"Adding a positive number can never make the total smaller than [3/5].",{}],
+[4,"A ribbon is 3[1/2] m long. Mrs. Cruz used 1[1/4] m for a gift and [3/4] m for a bow. How many meters of ribbon are left?",["2[1/4] m","1[1/4] m","5[1/2] m","1[1/2] m"],3,"3[1/2] − 1[1/4] − [3/4] = [14/4] − [5/4] − [3/4] = [6/4] = 1[1/2] m.",{0:"You subtracted only the gift piece.",2:"You added the pieces instead of subtracting."}],
+[4,"Ana ate [1/4] of a pizza and Ben ate [1/3] of the same pizza. What fraction of the pizza is left?",["[7/12]","[5/12]","[1/12]","[3/12]"],1,"Eaten: [3/12] + [4/12] = [7/12]. Left: 1 − [7/12] = [5/12].",{0:"That’s the part eaten, not the part left."}],
+[5,"Pack A has 6 pens for ₱72. Pack B has 10 pens for ₱130. Which is the better buy?",["Pack A (₱12 per pen vs ₱13 per pen)","Pack B (₱13 per pen vs ₱12 per pen)","Pack B, because it has more pens","Both are the same"],0,"₱72 ÷ 6 = ₱12 per pen; ₱130 ÷ 10 = ₱13 per pen. The lower unit price is the better buy.",{1:"Recheck the unit prices: A is ₱12 and B is ₱13.",2:"More pens doesn’t mean cheaper per pen."}],
+[6,"Use the “let x” method: 0.{45} (the digits 45 repeat) as a fraction in simplest form is",["[45/99]","[45/100]","[9/20]","[5/11]"],3,"x = 0.{45}, so 100x = 45.{45}; 99x = 45, x = [45/99] = [5/11].",{0:"Correct but not in simplest form."}]
+];
+const $=s=>document.querySelector(s),L="ABCD";
+const fx=s=>s.replace(/\[(\d+)\/(\d+)\]/g,'<span class="fr"><i>$1</i><i>$2</i></span>').replace(/\{(\d+)\}/g,'<span class="ov">$1</span>');
+const part=i=>i<16?0:i<21?1:2;
+let mode="practice",ids=[],cur=0,A={},P={};
+const sh=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const show=id=>["notes","quiz","res"].forEach(s=>$("#"+s).classList.toggle("hide",s!==id));
+function begin(list){const g=[[],[],[]];list.forEach(i=>g[part(i)].push(i));ids=[].concat(...g.map(sh));cur=0;A={};P={};ids.forEach(i=>P[i]=sh([0,1,2,3]));show("quiz");draw();scrollTo(0,0)}
+const locked=i=>mode==="practice"&&A[i]!=null;
+function draw(){
+ const i=ids[cur],q=Q[i];
+ $("#qn").textContent="Question "+(cur+1)+" of "+ids.length+"";
+ $("#pb").style.width=(Object.keys(A).length/ids.length*100)+"%";
+ let h='<div class="q">'+fx(q[1])+'</div>';
+ P[i].forEach((o,k)=>{let c="ch";
+  if(locked(i)){if(o===q[3])c+=" ok";else if(o===A[i])c+=" bad"}else if(A[i]===o)c+=" sel";
+  h+='<button class="'+c+'" data-o="'+o+'"><b>'+L[k]+'</b><span>'+fx(q[2][o])+'</span></button>'});
+ if(locked(i)){const r=A[i]===q[3];
+  h+='<div class="fb '+(r?"ok":"bad")+'"><b>'+(r?"✅ Correct!":"❌ Not quite.")+'</b> '+(r?"":fx(q[5][A[i]]||"Re-check your steps.")+' The answer is <b>'+L[P[i].indexOf(q[3])]+'</b>. ')+fx(q[4])+'</div>'}
+ $("#qc").innerHTML=h;
+ $("#qc").querySelectorAll(".ch").forEach(b=>b.onclick=()=>{if(locked(i))return;A[i]=+b.dataset.o;draw()});
+ $("#bk").disabled=cur===0;$("#bk").style.opacity=cur===0?.5:1;
+ $("#nx").textContent=cur===ids.length-1?"Finish ✓":"Next →";
+ $("#map").innerHTML=ids.map((x,k)=>{let c=k===cur?"cur ":"";
+  if(A[x]!=null)c+=mode==="practice"?(A[x]===Q[x][3]?"ok":"bad"):"d";
+  return '<button class="'+c+'" data-k="'+k+'">'+(k+1)+'</button>'}).join("");
+ $("#map").querySelectorAll("button").forEach(b=>b.onclick=()=>{cur=+b.dataset.k;draw();scrollTo(0,0)});
+}
+$("#go").onclick=()=>{begin(Q.map((_,i)=>i))};
+$("#bk").onclick=()=>{if(cur>0){cur--;draw();scrollTo(0,0)}};
+$("#nx").onclick=()=>{if(cur<ids.length-1){cur++;draw();scrollTo(0,0)}else finish()};
+function finish(){
+ const un=ids.filter(i=>A[i]==null).length;
+ if(un&&!confirm(un+" question(s) unanswered. Submit anyway?"))return;
+ const ok=ids.filter(i=>A[i]===Q[i][3]),bad=ids.filter(i=>A[i]!==Q[i][3]);
+ const pc=Math.round(ok.length/ids.length*100);
+ const msg=pc>=90?['🏅 Honors level! Excellent work.','ok']:pc>=75?['✅ Passed. Review the missed items to push higher.','ok']:['📘 Keep reviewing. Reread the notes and try again.','bad'];
+ const bar=(n,a,b)=>'<div class="st"><div class="l"><span>'+n+'</span><span>'+a+' / '+b+'</span></div><div class="bar"><div style="width:'+(b?a/b*100:0)+'%"></div></div></div>';
+ let h='<div class="card mid"><div class="tag">Your score</div><div class="score">'+ok.length+' / '+ids.length+'</div><div>'+pc+'%</div><p><span class="pill '+msg[1]+'">'+msg[0]+'</span></p></div>';
+ h+='<div class="card"><b>By topic</b>';
+ T.forEach((n,t)=>{const s=ids.filter(i=>Q[i][0]===t);if(s.length)h+=bar(n,s.filter(i=>ok.includes(i)).length,s.length)});
+ h+='</div>';
+ if(bad.length){h+='<div class="card"><b>Review: missed questions ('+bad.length+')</b>';
+  bad.forEach(i=>{const q=Q[i];h+='<div class="rv"><div class="tag">Q'+(i+1)+' · '+T[q[0]]+'</div><div>'+fx(q[1])+'</div><div style="color:var(--no)">Your answer: '+(A[i]==null?"(none)":fx(q[2][A[i]]))+'</div><div style="color:var(--ok)">Correct: '+fx(q[2][q[3]])+'</div><div class="sub">'+fx(q[4])+'</div></div>'});
+  h+='</div>'}
+ h+='<div class="row">'+(bad.length?'<button class="btn" id="rm">Retry missed</button>':'')+'<button class="btn sec" id="ra">Retake all</button></div><button class="btn sec" id="rn" style="margin-top:10px">Back to notes</button>';
+ $("#res").innerHTML=h;show("res");scrollTo(0,0);
+ if(bad.length)$("#rm").onclick=()=>begin(bad);
+ $("#ra").onclick=()=>begin(Q.map((_,i)=>i));
+ $("#rn").onclick=()=>{show("notes");scrollTo(0,0)};
+}
+$("#th").onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark"};
+document.querySelectorAll("#notes .in,#notes summary").forEach(e=>e.innerHTML=fx(e.innerHTML));
+</script>
+</body>
+</html>

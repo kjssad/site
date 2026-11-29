@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Science 7 Reviewer: Second Trimester</title>
+<style>
+:root{--bg:#f2f6f4;--card:#fff;--ink:#14262b;--mut:#5b6f73;--line:#d3dfdc;--acc:#0f766e;--accT:#fff;--good:#15803d;--goodB:#e4f6ea;--bad:#b42318;--badB:#fdeceb;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1a1d;--card:#15262a;--ink:#e6f0ee;--mut:#9ab0b3;--line:#27403f;--acc:#4fd1c1;--accT:#06201d;--good:#6ee79a;--goodB:#12301e;--bad:#ff8f85;--badB:#3a1a18;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1a1d;--card:#15262a;--ink:#e6f0ee;--mut:#9ab0b3;--line:#27403f;--acc:#4fd1c1;--accT:#06201d;--good:#6ee79a;--goodB:#12301e;--bad:#ff8f85;--badB:#3a1a18;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.wrap{max-width:640px;margin:0 auto;padding:14px 16px 40px}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+h1,h2,.q{font-family:Georgia,"Iowan Old Style",serif}
+h1{font-size:1.05rem;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.btn{background:var(--acc);color:var(--accT);border:0;border-radius:12px;padding:14px 20px;font-weight:600;min-height:50px;width:100%}
+.btn.sec{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;gap:10px;margin-top:14px}
+.bar{height:6px;background:var(--line);border-radius:9px;overflow:hidden;margin:6px 0 14px}
+.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.meta{display:flex;justify-content:space-between;color:var(--mut);font-size:.88rem}
+.q{font-size:1.2rem;line-height:1.4;margin:10px 0 14px}
+.ctx{background:var(--bg);border-left:3px solid var(--acc);padding:10px 12px;border-radius:6px;font-style:italic;font-size:.95rem;margin:10px 0}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px;min-height:52px}
+.opt b{flex:0 0 26px;height:26px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:.85rem}
+.opt:not(:disabled):active{border-color:var(--acc)}
+.opt.ok{border-color:var(--good);background:var(--goodB)}
+.opt.no{border-color:var(--bad);background:var(--badB)}
+.opt:disabled{cursor:default;color:var(--ink);opacity:1}
+.fb{border-radius:12px;padding:12px 14px;margin-top:4px;font-size:.97rem}
+.fb.ok{background:var(--goodB);border:1px solid var(--good)}
+.fb.no{background:var(--badB);border:1px solid var(--bad)}
+.fb strong{display:block;margin-bottom:2px}
+.tmr{height:4px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:12px}
+.tmr i{display:block;height:100%;width:100%;background:var(--acc)}
+.nt h2{margin:.1rem 0 .6rem;font-size:1.3rem}
+.nt li{margin-bottom:.45rem}
+.nt ul{padding-left:1.1rem;margin:0}
+.nt .ex{background:var(--bg);border-radius:8px;padding:8px 10px;margin-top:10px;font-size:.95rem}
+.big{font:700 3rem/1 Georgia,serif;margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.95rem}
+td{padding:7px 4px;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.miss{font-size:.92rem;color:var(--mut)}
+label.sw{display:flex;align-items:center;gap:8px;font-size:.9rem;color:var(--mut)}
+.hide{display:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>Science 7 Reviewer<br><span style="font-weight:400;color:var(--mut);font-size:.85rem">Second Trimester</span></h1><button class="ic" id="th" aria-label="Switch light or dark theme">Theme</button></header>
+<main id="app"></main>
+</div>
+<script>
+var NOTES=[
+["Cells: how many?",["<b>Unicellular</b> = one cell does every life activity (feeding, growing, reproducing).","<b>Multicellular</b> = many cells. The number of cells decides it, not size: a tiny seedling is still multicellular.","In a multicellular body, cells are <b>specialized</b> and depend on one another."],"Nerve cell: sends signals (dendrites, axon). Red blood cell: carries oxygen. White blood cell: fights harmful bodies. Muscle cell: long and slender, helps movement. Skin cell: stacked to form a protective barrier."],
+["Prokaryotic vs. eukaryotic",["<b>Prokaryotic</b>: DNA in a <b>nucleoid</b> (no membrane), no membrane-bound organelles, smaller and simpler.","<b>Eukaryotic</b>: DNA inside a true <b>nucleus</b>, has organelles like mitochondria, larger and more complex.","<b>Both</b> have a cell membrane, DNA, ribosomes and cytoplasm."],"Prokaryotes: bacteria such as <i>E. coli</i>, and archaeans. Eukaryotes: yeast, mushroom, plants, animals."],
+["Type vs. number",["Unicellular/multicellular tells the <b>number</b> of cells. Prokaryotic/eukaryotic tells the <b>type</b> of cell.","Not all unicellular organisms are prokaryotes. Yeast is unicellular but eukaryotic."],"Two-way: Yeast = UE. <i>E. coli</i> = UP. Mushroom = ME. Archaeans = UP."],
+["The store and mall analogy",["A <b>one-room store</b>: one person does every job. This is like one cell doing every life activity.","A <b>mall</b>: many workers with different jobs who cooperate. This is like specialized cells in a multicellular organism.","More cells with specialized jobs let an organism do more complex things."],""],
+["Solutions",["<b>Unsaturated</b>: can dissolve more solute. <b>Saturated</b>: holds the most solute. <b>Supersaturated</b>: holds extra; tapping it makes crystals form.","<b>Polarity</b>: polar substances dissolve best in polar solvents (like dissolves like). Water is a polar solvent."],"% m/v = grams of solute per 100 mL of <i>solution</i>. 2% m/v = 2 g solute in 100 mL solution."],
+["Percent by mass, acids, bases and salts",["% by mass = mass of solute / mass of solution x 100. Solution = solute + solvent.","<b>Base</b> on litmus: blue stays blue, red turns blue. <b>Acid</b>: blue turns red.","Safety: read the label, keep chemicals in labeled containers, never mix cleaners, never taste."],"14 g salt in 186 g water: 14 / (14 + 186) x 100 = 7%."]
+];
+var P=["I. Multiple Choice","II. Modified True or False","III. Two-Way Classification","IV. Venn Diagram","V. Problem Solving and Short Answer","VI. Essay"];
+var T="TRUE (no change)";
+var Q=[
+[0,"","A student says, “A tiny seedling is unicellular because it is so small.” Which is the best correction?",["Seedlings are too small to have a nucleus.","The number of cells decides it, not size, and a seedling is made of many cells.","All young plants are unicellular.","Seedlings are prokaryotes."],1,"Unicellular or multicellular depends on cell number, not size. A seedling has many cells."],
+[0,"","Which cell-and-job match is correct?",["Muscle cell: carries oxygen","Skin cell: helps the body move","Red blood cell: engulfs harmful bodies","Nerve cell: sends signals using dendrites and an axon"],3,"Nerve cells send signals. Red blood cells carry oxygen, muscle cells help movement, and skin cells protect."],
+[0,"","Which statement correctly compares where DNA is found?",["Prokaryotic DNA is in a nucleoid with no membrane around it. Eukaryotic DNA is inside a nucleus.","Both cell types keep DNA inside a nucleus.","Prokaryotic DNA is inside a nucleus. Eukaryotic DNA is in a nucleoid.","Only eukaryotic cells carry DNA."],0,"Prokaryotes have a nucleoid with no membrane. Eukaryotes keep DNA in a nucleus. All cells have DNA."],
+[0,"","Which pair of features is found in a bacterial cell AND a human cell?",["Nucleus and DNA","Nucleoid and cell membrane","Cell membrane and DNA","Cell wall and mitochondria"],2,"Both cell types have a cell membrane and DNA. A nucleus, mitochondria and animal cell walls do not fit both."],
+[0,"","A scientist finds mitochondria in a cell. What else must be true?",["The cell has a cell wall.","The cell is prokaryotic.","The cell belongs to a multicellular organism.","The cell has a nucleus."],3,"Mitochondria are membrane-bound organelles, found only in eukaryotic cells, which have a true nucleus."],
+[0,"A one-room store has one person who does every job alone: selling, cleaning, stocking shelves, and working the cash register. A mall has many shops. Different workers have different jobs, and they cooperate so the mall can serve many more customers.","Which statement best matches this analogy to cells?",["The store owner is like a multicellular organism, and the mall workers are like prokaryotic cells.","The store and the mall are the same because both have workers.","The store owner is like one cell doing every life activity, and the mall workers are like specialized cells with different jobs that cooperate.","The mall workers are like cells that all do the same job."],2,"One worker doing everything is like one cell doing every life activity. Mall workers are like specialized cells that cooperate."],
+[0,"","A clear solution in a flask suddenly forms many crystals when a student taps the flask. The solution was:",["Unsaturated","Supersaturated","Saturated","Dilute"],1,"A supersaturated solution holds extra solute, so a tap triggers crystal formation."],
+[0,"","Which statement describes a 2% m/v solution?",["2 mL of solute in 100 mL of solution","2 g of solute in 100 g of solution","2 g of solute in 100 mL of solvent","2 g of solute in 100 mL of solution"],3,"m/v means mass of solute (g) per volume of solution (mL): 2 g in 100 mL of solution."],
+[0,"","Which statement about polarity is correct?",["Nonpolar substances dissolve best in water.","Polar substances dissolve best in polar solvents.","All solids dissolve in any liquid.","Water is a nonpolar solvent."],1,"Like dissolves like. Water is polar, so polar substances dissolve best in it."],
+[0,"","Lito dips blue and red litmus paper into a cleaning liquid to find out if it is a base. Which result shows that it is a base?",["Blue turns red; red stays red.","Blue stays blue; red turns blue.","Both papers turn red.","Both papers stay the same color."],1,"A base turns red litmus blue and leaves blue litmus blue."],
+[0,"","Which is a salt?",["Vinegar","Soap","Table salt","Lemon juice"],2,"Table salt is a salt. Vinegar and lemon juice are acids, and soap is a base."],
+[0,"","Which is a safe practice with household chemicals?",["Mixing cleaners for a stronger effect","Storing them in unmarked containers","Reading the label before use","Tasting them to identify them"],2,"Always read the label first. Never mix, never taste, and keep containers labeled."],
+[1,"","<b>White blood cells carry oxygen through the body.</b> Is this true? If not, which phrase replaces “White blood cells”?",["Skin cells","Red blood cells",T,"Nerve cells"],1,"Red blood cells carry oxygen. White blood cells defend the body."],
+[1,"","<b>Archaeans are prokaryotes.</b> Is this true? If not, which phrase fixes it?",["Eukaryotes","Plants","Fungi",T],3,"Archaeans are prokaryotes, so the statement is true."],
+[1,"","<b>A unicellular organism must depend on other cells to carry out its life activities.</b> Which fixes the statement?",["Needs specialized cells to survive",T,"Is always visible without a microscope","Can carry out all its life activities on its own"],3,"One cell does everything for a unicellular organism, so it does not depend on other cells."],
+[1,"","<b>Prokaryotic cells are usually larger and more complex than eukaryotic cells.</b> Which phrase replaces “larger and more complex”?",["Smaller and more complex","Larger and simpler",T,"Smaller and simpler"],3,"Prokaryotic cells are smaller and simpler than eukaryotic cells."],
+[1,"","<b>Plant cells have a cell wall made of cellulose.</b> Is this true? If not, which fixes it?",["Chitin","Protein","Peptidoglycan",T],3,"Plant cell walls are made of cellulose, so the statement is true."],
+[1,"","<b>All unicellular organisms are prokaryotes.</b> Which word replaces “All”?",[T,"None","Some","Only"],2,"Some unicellular organisms are prokaryotes (bacteria). Yeast is unicellular but eukaryotic."],
+[1,"","<b>Nerve cells are stacked together to form a protective barrier.</b> Which phrase replaces “Nerve cells”?",["Skin cells","Muscle cells",T,"Red blood cells"],0,"Skin cells are stacked to form a protective barrier. Nerve cells send signals."],
+[1,"","<b>Muscle cells are long and slender, which helps the body move.</b> Is this true? If not, which fixes it?",["Round and flat",T,"Short and round","Thin and sheet-like"],1,"Muscle cells are long and slender, which helps movement. The statement is true."],
+[1,"","<b>The cells of a multicellular organism are identical and all do the same job.</b> Which phrase replaces “identical and all do the same job”?",[T,"Prokaryotic and unicellular","Specialized, with different jobs","Always smaller than bacteria"],2,"Cells in a multicellular organism are specialized, with different jobs."],
+[2,"","Classify: <b>Yeast</b>",["Unicellular, prokaryotic (UP)","Unicellular, eukaryotic (UE)","Multicellular, prokaryotic (MP)","Multicellular, eukaryotic (ME)"],1,"Yeast is one cell with a nucleus: unicellular and eukaryotic."],
+[2,"","Classify: <i>Escherichia coli</i>",["Multicellular, eukaryotic (ME)","Multicellular, prokaryotic (MP)","Unicellular, prokaryotic (UP)","Unicellular, eukaryotic (UE)"],2,"E. coli is a bacterium: one cell, no true nucleus."],
+[2,"","Classify: <b>Mushroom</b>",["Multicellular, eukaryotic (ME)","Unicellular, eukaryotic (UE)","Unicellular, prokaryotic (UP)","Multicellular, prokaryotic (MP)"],0,"A mushroom is made of many cells with nuclei: multicellular and eukaryotic."],
+[2,"","Classify: <b>Archaeans</b>",["Unicellular, eukaryotic (UE)","Multicellular, prokaryotic (MP)","Multicellular, eukaryotic (ME)","Unicellular, prokaryotic (UP)"],3,"Archaeans are single-celled prokaryotes."],
+[3,"","Which is found <b>only in prokaryotic cells</b>?",["A true nucleus","DNA in a nucleoid with no membrane around it","Mitochondria","Larger and more complex size"],1,"A nucleoid with no membrane is a prokaryotic feature."],
+[3,"","Which feature describes <b>only prokaryotic cells</b>?",["Membrane-bound organelles","Larger and more complex","Smaller and simpler","A true nucleus"],2,"Prokaryotic cells are smaller and simpler, with no membrane-bound organelles."],
+[3,"","Which is found <b>only in eukaryotic cells</b>?",["Nucleoid","Smaller and simpler structure","No membrane-bound organelles","Membrane-bound organelles such as mitochondria"],3,"Membrane-bound organelles such as mitochondria are only in eukaryotic cells."],
+[3,"","Which feature describes <b>only eukaryotic cells</b>?",["A true nucleus","Nucleoid","Smaller and simpler","No true nucleus"],0,"Eukaryotic DNA is inside a true nucleus."],
+[3,"","Which is found in <b>both</b> prokaryotic and eukaryotic cells?",["True nucleus","Cell membrane","Mitochondria","Cellulose cell wall"],1,"Both cell types have a cell membrane (also DNA, ribosomes, cytoplasm)."],
+[4,"","A solution is made from 14 g of salt in 186 g of water. Which is the correct formula and substitution for percent by mass?",["14 ÷ 186 × 100","14 × 186 ÷ 100","14 ÷ (14 + 186) × 100","186 ÷ 200 × 100"],2,"% by mass = solute ÷ solution × 100. Solution mass = 14 + 186 = 200 g."],
+[4,"","A solution is made from 14 g of salt in 186 g of water. What is its percent by mass?",["7.5%","14%","7%","93%"],2,"14 ÷ 200 × 100 = 7%. Using 186 as the denominator (7.5%) is the common mistake."],
+[4,"","A classmate says, “Unicellular and prokaryotic mean the same thing.” Why is this not correct?",["Both words describe the number of cells.","Unicellular describes the number of cells; prokaryotic describes the type of cell.","Unicellular describes the type of cell; prokaryotic describes the number of cells.","They mean the same; only the spelling differs."],1,"Number of cells (unicellular) and type of cell (prokaryotic) are different ideas."],
+[4,"","A classmate says, “Unicellular and prokaryotic mean the same thing.” How does yeast show that this is wrong?",["Yeast is unicellular and prokaryotic.","Yeast is multicellular and eukaryotic.","Yeast is unicellular but eukaryotic, because it has a nucleus.","Yeast is multicellular and prokaryotic."],2,"Yeast is one cell yet has a nucleus, so unicellular does not mean prokaryotic."],
+[4,"","What would you find in a bacterium that you would not find in yeast?",["A true nucleus","Mitochondria","Membrane-bound organelles","A nucleoid, with DNA not enclosed in a membrane"],3,"A bacterium has a nucleoid. Yeast has a true nucleus."],
+[5,"","A classmate says: “A multicellular organism is just a bunch of unicellular organisms living together, so a single human cell could live on its own like a bacterium.” What is the best response?",["Agree: all cells can live alone.","Agree: human cells are prokaryotic.","Disagree: cells in a multicellular organism are specialized and depend on one another.","Disagree: human cells have no DNA."],2,"Human cells are specialized and depend on other cells. A bacterium does all jobs by itself."],
+[5,"","A classmate says a single human cell could live on its own like a bacterium. Which is a valid reason to disagree?",["Cells in a multicellular body are specialized, with different jobs, and depend on one another.","All human cells are identical.","Bacteria are larger than human cells.","Single cells never need nutrients."],0,"Specialization and interdependence separate multicellular cells from independent unicellular organisms."],
+[5,"","A classmate says a single human cell could live on its own like a bacterium. Which is a valid reason to disagree?",["A single human cell has a cell wall.","Human cells have no DNA.","A single human cell cannot carry out all life activities alone.","All cells are prokaryotes."],2,"A single human cell cannot do every life activity by itself, unlike a bacterium."],
+[5,"A one-room store has one person who does every job alone. A mall has many shops where different workers have different jobs and cooperate.","In the analogy, what does the <b>one-room store</b> represent?",["Many specialized cells working together","A multicellular organism","The mall workers","One cell doing every life activity, like a unicellular organism"],3,"One person doing every job is like a single cell doing every life activity."],
+[5,"A one-room store has one person who does every job alone. A mall has many shops where different workers have different jobs and cooperate.","How does the analogy relate cell number to what an organism can do?",["More specialized cells that cooperate allow more complex functions.","Cell number has no effect on function.","One cell can always do more than many cells.","Cells in a mall all do the same job."],0,"Like mall workers with different jobs, many specialized cells cooperating can do more complex things."]
+];
+var $=function(id){return document.getElementById(id)},app=$("app"),S={order:[],i:0,ans:{}};
+var L="ABCD";
+function sv(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function ld(k){try{return localStorage.getItem(k)}catch(e){return null}}
+var th=ld("s7th");if(th)document.documentElement.dataset.theme=th;
+$("th").onclick=function(){var d=document.documentElement,dark=d.dataset.theme?d.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;d.dataset.theme=dark?"light":"dark";sv("s7th",d.dataset.theme)};
+var nIdx=0;
+function notes(){var n=NOTES[nIdx];app.innerHTML='<div class="meta"><span>Study notes</span><span>'+(nIdx+1)+' of '+NOTES.length+'</span></div><div class="bar"><i style="width:'+((nIdx+1)/NOTES.length*100)+'%"></i></div><div class="card nt"><h2>'+n[0]+'</h2><ul>'+n[1].map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul>'+(n[2]?'<div class="ex">'+n[2]+'</div>':'')+'</div><div class="row">'+(nIdx?'<button class="btn sec" id="pv">Back</button>':'')+'<button class="btn" id="nx">'+(nIdx<NOTES.length-1?'Next note':'Start review')+'</button></div>'+(nIdx<NOTES.length-1?'<div class="row"><button class="btn sec" id="sk">Skip notes</button></div>':'');
+if($("pv"))$("pv").onclick=function(){nIdx--;notes()};
+$("nx").onclick=function(){if(nIdx<NOTES.length-1){nIdx++;notes()}else start(false)};
+if($("sk"))$("sk").onclick=function(){start(false)};scrollTo(0,0)}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function start(){S.order=[];P.forEach(function(_,p){var g=[];Q.forEach(function(q,k){if(q[0]===p)g.push(k)});S.order=S.order.concat(shuffle(g))});S.ans={};S.i=0;show()}
+function show(){if(S.i>=S.order.length)return results();var k=S.order[S.i],q=Q[k],n=S.order.length,sc=0;
+S.order.forEach(function(x){if(S.ans[x]===Q[x][4])sc++});
+var h='<div class="meta"><span>Question '+(S.i+1)+' of '+n+'</span><span>Correct: '+sc+'</span></div><div class="bar"><i style="width:'+(S.i/n*100)+'%"></i></div><div class="card">'+(q[1]?'<div class="ctx">'+q[1]+'</div>':'')+'<div class="q">'+q[2]+'</div>';
+q[3].forEach(function(o,j){h+='<button class="opt" data-j="'+j+'"><b>'+L[j]+'</b><span>'+o+'</span></button>'});
+h+='<div id="fb"></div></div><div class="row">'+(S.i?'<button class="btn sec" id="bk" style="flex:0 0 34%">Back</button>':'')+'<button class="btn hide" id="nx">Next</button></div>';
+app.innerHTML=h;
+[].forEach.call(app.querySelectorAll(".opt"),function(b){b.onclick=function(){pick(k,+b.dataset.j)}});
+if($("bk"))$("bk").onclick=function(){S.i--;show()};
+if(S.ans[k]!==undefined)reveal(k,S.ans[k]);scrollTo(0,0)}
+function reveal(k,j){var q=Q[k],ok=j===q[4];
+[].forEach.call(app.querySelectorAll(".opt"),function(b,x){b.disabled=true;if(x===q[4])b.classList.add("ok");else if(x===j)b.classList.add("no")});
+$("fb").innerHTML='<div class="fb '+(ok?'ok':'no')+'"><strong>'+(ok?'Correct!':'Not quite. The answer is '+L[q[4]]+'.')+'</strong>'+q[5]+'</div>';
+$("nx").classList.remove("hide");$("nx").textContent=S.i===S.order.length-1?"See results":"Next";$("nx").onclick=function(){S.i++;show()}}
+function pick(k,j){if(S.ans[k]!==undefined)return;S.ans[k]=j;reveal(k,j);$("fb").scrollIntoView({block:"nearest",behavior:"smooth"})}
+function results(){var sc=0,miss=[];S.order.forEach(function(k,x){if(S.ans[k]===Q[k][4])sc++;else miss.push(x+1)});
+var tot=S.order.length;
+app.innerHTML='<div class="card" style="text-align:center"><div class="meta" style="justify-content:center">Your score</div><div class="big">'+sc+' / '+tot+'</div><div>'+(miss.length?'Retry the ones you missed to lock them in.':'Perfect run! You are ready for the exam.')+'</div>'+(miss.length?'<div class="miss" style="margin-top:10px">Missed questions: '+miss.join(", ")+'</div>':'')+'</div><div class="row">'+(miss.length?'<button class="btn" id="rm">Retry missed only</button>':'')+'<button class="btn sec" id="ra">Start over</button></div><div class="row"><button class="btn sec" id="bk">Back to last question</button><button class="btn sec" id="rn">Read the notes again</button></div>';
+if($("rm"))$("rm").onclick=function(){var m=S.order.filter(function(k){return S.ans[k]!==Q[k][4]});m.forEach(function(k){delete S.ans[k]});S.order=shuffle(m);S.ans={};S.i=0;show()};
+$("ra").onclick=function(){start()};$("rn").onclick=function(){nIdx=0;notes()};$("bk").onclick=function(){S.i=S.order.length-1;show()};scrollTo(0,0)}
+notes();
+</script>
+</body>
+</html>

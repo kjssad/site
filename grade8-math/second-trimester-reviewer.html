@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Math 8 Reviewer: Factoring Trinomials (x² + bx + c)</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--tx:#1b1f2a;--mu:#5c6577;--ac:#3b5bdb;--acx:#fff;--bd:#d9deea;--ok:#177a43;--okb:#e4f6ec;--bad:#b3261e;--badb:#fdeceb;--tb:#eef1fa}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12141a;--card:#1c2030;--tx:#e8eaf2;--mu:#a2a9bd;--ac:#8ea2ff;--acx:#10131f;--bd:#33394f;--ok:#6ee7a0;--okb:#173325;--bad:#ff8f87;--badb:#3a1d1d;--tb:#252b40}}
+:root[data-theme=dark]{--bg:#12141a;--card:#1c2030;--tx:#e8eaf2;--mu:#a2a9bd;--ac:#8ea2ff;--acx:#10131f;--bd:#33394f;--ok:#6ee7a0;--okb:#173325;--bad:#ff8f87;--badb:#3a1d1d;--tb:#252b40}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+.wrap{max-width:720px;margin:0 auto;padding:14px}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+h1{font-size:1.15rem;margin:0}
+h2{font-size:1.05rem;margin:18px 0 6px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:12px}
+button{font:inherit;color:inherit;cursor:pointer}
+.ico{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;min-height:44px}
+.btn{background:var(--ac);color:var(--acx);border:0;border-radius:12px;padding:13px 18px;font-weight:600;min-height:48px;width:100%;margin-top:8px}
+.btn.alt{background:transparent;color:var(--ac);border:2px solid var(--ac)}
+ul,ol{padding-left:22px;margin:6px 0}li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid var(--bd);padding:7px 8px;text-align:left}th{background:var(--tb)}
+.tw{overflow-x:auto}
+.eg{background:var(--tb);border-radius:10px;padding:8px 12px;margin:6px 0}
+.meta{display:flex;justify-content:space-between;color:var(--mu);font-size:.9rem;margin-bottom:6px}
+.pb{height:8px;background:var(--tb);border-radius:99px;overflow:hidden;margin-bottom:12px}
+.pb div{height:100%;width:0;background:var(--ac);transition:width .3s}
+#q{font-size:1.15rem;font-weight:600;margin:0 0 12px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:2px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:10px;min-height:52px}
+.opt b{background:var(--tb);border-radius:8px;min-width:30px;height:30px;display:grid;place-items:center;flex:none}
+.opt:not(:disabled):hover{border-color:var(--ac)}
+.opt:disabled{cursor:default;color:var(--tx)}
+.opt.ok{border-color:var(--ok);background:var(--okb)}
+.opt.bad{border-color:var(--bad);background:var(--badb)}
+#fb{border-radius:12px;padding:12px 14px;margin:4px 0 8px}
+#fb.ok{background:var(--okb);border:1px solid var(--ok)}
+#fb.bad{background:var(--badb);border:1px solid var(--bad)}
+.big{font-size:2.4rem;font-weight:700;text-align:center;margin:4px 0}
+.mi{border-top:1px solid var(--bd);padding:12px 0}
+.mi small{color:var(--mu)}
+[hidden]{display:none!important}
+sup{font-size:.7em;line-height:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>Math 8 Reviewer: Factoring Trinomials</h1><button class="ico" id="theme" aria-label="Toggle light or dark theme">🌓 Theme</button></header>
+
+<section id="notes">
+<div class="card">
+<h2 style="margin-top:0">Read these notes first</h2>
+<p><b>Topic:</b> factoring trinomials of the form x<sup>2</sup> + bx + c (where the coefficient of x<sup>2</sup> is 1), plus common factors, special products, and finding missing values.</p>
+<h2>1. Factoring trinomials: x<sup>2</sup> + bx + c</h2>
+<div class="eg"><b>The third term is positive (+)</b>
+<ol><li>List the factor pairs of the third term.</li>
+<li>Pick the pair whose <b>sum</b> equals the number in the middle term (ignore its sign for now).</li>
+<li>Both factors take the sign of the middle term.</li></ol></div>
+<div class="eg"><b>The third term is negative (−)</b>
+<ol><li>List the factor pairs of the third term.</li>
+<li>Pick the pair whose <b>difference</b> (bigger − smaller) equals the number in the middle term (ignore its sign for now).</li>
+<li>The factors have opposite signs. The bigger factor takes the sign of the middle term; the smaller factor takes the opposite sign.</li></ol></div>
+<p><b>Limits of these rules</b></p>
+<ul><li>They work only when the coefficient of x<sup>2</sup> is 1. Other values come later.</li>
+<li>No middle term (like x<sup>2</sup> − 9): use the DOTS (Difference of Two Squares) method instead.</li>
+<li>Trinomials with no factor pair that works (not factorable) are not covered here.</li></ul>
+<h2>Optional: check your answer</h2>
+<p>If you want to be sure, multiply the two binomials back (FOIL). You should get the original trinomial.</p>
+<h2>2. Greatest common factor (GCF): factor completely</h2>
+<ul><li>8x<sup>2</sup> − 12x = 4x(2x − 3). Take out the greatest common factor (GCF): the greatest number times the smallest exponent of each variable.</li>
+<li>“Completely factored” means no common factor is left in any factor. 4x<sup>2</sup> − 36 = 4(x + 3)(x − 3).</li></ul>
+<h2>3. Special products: perfect square trinomials and difference of two squares</h2>
+<ul><li><b>Perfect square trinomial:</b> a<sup>2</sup> + 2ab + b<sup>2</sup> = (a + b)<sup>2</sup>. The middle term must equal 2 × (first factor) × (last factor).</li>
+<li><b>Difference of two squares:</b> a<sup>2</sup> − b<sup>2</sup> = (a + b)(a − b). A sum of squares such as x<sup>2</sup> + 49 does not factor.</li></ul>
+<h2>4. Finding the possible values of k in x<sup>2</sup> + kx + c</h2>
+<p>List the integer pairs whose product is c, then add each pair. The sums are the possible values of k.</p>
+<h2>Common mistakes to avoid</h2>
+<ul><li>Right product but wrong sum (or the other way around).</li><li>Sign slips, especially when c is negative.</li><li>Stopping before a common factor is removed.</li></ul>
+<button class="btn" id="go">Start the reviewer (31 questions)</button>
+</div>
+</section>
+
+<section id="quiz" hidden>
+<div class="meta"><span id="cnt"></span><span id="sc"></span></div>
+<div class="pb"><div id="bar"></div></div>
+<div class="card">
+<p id="q"></p>
+<div id="opts"></div>
+<div id="fb" hidden></div>
+<button class="btn" id="next" hidden>Next</button>
+</div>
+</section>
+
+<section id="res" hidden>
+<div class="card">
+<div class="big" id="rs"></div>
+<p id="rm" style="text-align:center"></p>
+<button class="btn" id="retry">Retry missed items</button>
+<button class="btn alt" id="again">Restart (reshuffle)</button>
+<button class="btn alt" id="rn">Read the notes again</button>
+</div>
+<div class="card" id="ml"></div>
+</section>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const fmt=s=>s.replace(/\^(\d+)/g,'<sup>$1</sup>');
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const nm=n=>n<0?'−'+(-n):''+n;
+const sg=n=>(n<0?'− ':'+ ')+Math.abs(n);
+const fx=(m,n)=>`(x ${sg(m)})(x ${sg(n)})`;
+const tri=(b,c)=>'x^2'+(b?' '+(b===1?'+ x':b===-1?'− x':sg(b).replace(/(\d+)/,'$1x')):'')+(c?' '+sg(c):'');
+const ab=Math.abs,sw=b=>b<0?'−':'+';
+const pairsOf=c=>{c=ab(c);const r=[];for(let x=1;x*x<=c;x++)if(c%x===0)r.push(`${x} × ${c/x}`);return r.join(', ')};
+const fb=(b,c,m,n,p0,q0)=>{const B=ab(b),C=ab(c),a=ab(m),d=ab(n),big=Math.max(a,d),sm=Math.min(a,d),S=x=>x.sort((u,v)=>u-v).join();
+  if(a*d!==C)return `${a} × ${d} = ${a*d}, so ${a} and ${d} are not a factor pair of ${C}. The factor pairs of ${C} are ${pairsOf(c)}.`;
+  if(S([a,d])!==S([ab(p0),ab(q0)]))return c>0?`${a} + ${d} = ${a+d}, but the pair must add up to ${B} (the middle term, ignoring its sign). The factor pairs of ${C} are ${pairsOf(c)}.`:`${big} − ${sm} = ${big-sm}, but the difference (bigger − smaller) must equal ${B} (the middle term, ignoring its sign). The factor pairs of ${C} are ${pairsOf(c)}.`;
+  if(c>0)return m*n<0?`The pair is right, but opposite signs would make the third term negative. The third term is positive, so both factors take the sign of the middle term (${sw(b)}).`:`The pair is right, but the signs are not. The third term is positive, so both factors take the sign of the middle term (${sw(b)}).`;
+  return m*n>0?`The pair is right, but the same signs would make the third term positive. The third term is negative, so the factors must have opposite signs.`:`The pair and the opposite signs are right, but the bigger factor (${big}) must take the sign of the middle term (${sw(b)}), and the smaller factor (${sm}) takes the opposite sign.`};
+const ex=(b,c,m,n)=>{const B=ab(b),big=Math.max(ab(m),ab(n)),sm=Math.min(ab(m),ab(n));
+  return c>0?`The third term is positive (+), so list the factor pairs of ${c}: ${pairsOf(c)}. The pair that adds up to ${B} is ${sm} and ${big} (${sm} + ${big} = ${B}). Both factors take the sign of the middle term (${sw(b)}), so ${fx(m,n)}.`
+  :`The third term is negative (−), so the factors have opposite signs. The factor pairs of ${ab(c)} are ${pairsOf(c)}. The pair whose difference (bigger − smaller) is ${B} is ${big} and ${sm} (${big} − ${sm} = ${B}). The bigger factor, ${big}, takes the sign of the middle term (${sw(b)}); the smaller factor, ${sm}, takes the opposite sign. So ${fx(m,n)}.`};
+const F=(b,c,P,ci,pre='Factor ')=>{const [p0,q0]=P[ci];return{q:pre+tri(b,c)+'.',
+  o:P.map(([x,y],k)=>({t:fx(x,y),f:k===ci?'':fb(b,c,x,y,p0,q0)})),a:ci,e:ex(b,c,p0,q0)}};
+const Q=(q,o,a,e,f={})=>({q,o:o.map((t,k)=>({t,f:f[k]||''})),a,e});
+const G=[
+[F(5,4,[[-1,-4],[2,2],[1,4],[1,-4]],2),
+F(8,15,[[1,15],[3,-5],[-3,-5],[3,5]],3),
+F(-9,8,[[-1,-8],[1,8],[-1,8],[-2,-4]],0),
+F(12,36,[[3,12],[6,6],[6,-6],[-6,-6]],1),
+F(3,-10,[[5,2],[-5,2],[5,-2],[-5,-2]],2),
+F(-4,-12,[[-6,-2],[-6,2],[6,-2],[6,2]],1),
+F(-13,40,[[-4,-10],[-5,8],[-5,-8],[5,8]],2),
+F(5,-24,[[8,-3],[12,-2],[6,-4],[-8,3]],0),
+F(-2,-24,[[-12,2],[-8,3],[6,-4],[-6,4]],3),
+F(7,12,[[2,6],[1,12],[-3,-4],[3,4]],3),
+Q('Which trinomial has the factors (x − 4)(x + 7)?',['x^2 + 11x − 28','x^2 + 3x − 28','x^2 − 3x − 28','x^2 + 3x + 28'],1,'(x − 4)(x + 7) = x^2 + 7x − 4x − 28 = x^2 + 3x − 28.',{0:'That adds 4 + 7. The middle term is −4 + 7 = 3.',2:'Sign slip: −4 + 7 = +3, so the middle term is +3x.',3:'The last term is (−4)(7) = −28, not +28.'}),
+Q('In factoring x^2 − 7x + 12, which pair of numbers has a product of 12 and a sum of −7?',['3 and 4','−2 and −6','−3 and −4','−1 and −12'],2,'The third term (12) is positive, so list the factor pairs of 12: 1 × 12, 2 × 6, 3 × 4. The pair that adds up to 7 is 3 and 4. The middle term is negative, so both numbers take the − sign: −3 and −4.',{0:'3 × 4 = 12 and 3 + 4 = 7, but the middle term is negative. When the third term is positive, both numbers take the sign of the middle term (−).',1:'(−2)(−6) = 12, but 2 + 6 = 8, not 7.',3:'(−1)(−12) = 12, but 1 + 12 = 13, not 7.'}),
+Q('What is the greatest common monomial factor of 12x^3y^2 and 18x^2y^5?',['36x^3y^5','6xy','3x^2y^2','6x^2y^2'],3,'The GCF of 12 and 18 is 6. Use the smallest exponent of each variable: x^2 and y^2. So the GCF is 6x^2y^2.',{0:'36 is a common multiple, not the greatest common factor.',1:'The smallest exponents are x^2 and y^2, not x and y.',2:'3 is a common factor, but 6 is greater.'}),
+Q('Which binomial is a difference of two squares?',['x^2 + 49','9x^2 − 20','16x^2 − 81','x^3 − 25'],2,'16x^2 − 81 = (4x)^2 − 9^2, so it is a difference of two squares.',{0:'x^2 + 49 is a sum of squares.',1:'20 is not a perfect square.',3:'x^3 is not a perfect square.'}),
+Q('Which of the following is a perfect square trinomial?',['x^2 − 10x − 25','x^2 + 10x + 25','x^2 + 12x + 25','x^2 + 5x + 25'],1,'x^2 + 10x + 25 = (x + 5)^2, and the middle term is 2(x)(5) = 10x.',{0:'The last term of a perfect square trinomial cannot be negative.',2:'The middle term should be 2(x)(5) = 10x, not 12x.',3:'The middle term should be 2(x)(5) = 10x, not 5x.'}),
+Q('Factor completely: 8x^2 − 12x',['2x(4x − 6)','4(2x^2 − 3x)','4x(2x − 3)','2(4x^2 − 6x)'],2,'The GCF of 8x^2 and 12x is 4x, so 8x^2 − 12x = 4x(2x − 3).',{0:'4x − 6 still has a common factor of 2.',1:'2x^2 − 3x still has a common factor of x.',3:'4x^2 − 6x still has a common factor of 2x.'})],
+[F(11,24,[[-3,-8],[3,8],[4,6],[1,24]],1,'Factor completely: '),
+F(-11,18,[[2,9],[-2,-9],[-3,-6],[-1,-18]],1,'Factor completely: '),
+F(6,-7,[[1,-7],[1,7],[-1,7],[-1,-7]],2,'Factor completely: '),
+F(-5,-14,[[7,-2],[-7,2],[-7,-2],[-14,1]],1,'Factor completely: '),
+F(1,-20,[[-5,4],[5,-4],[5,4],[10,-2]],1,'Factor completely: '),
+F(-3,-18,[[6,-3],[-6,-3],[-9,2],[-6,3]],3,'Factor completely: '),
+F(9,18,[[-3,-6],[2,9],[3,6],[1,18]],2,'Factor completely: '),
+F(-10,9,[[1,9],[-1,9],[-3,-3],[-1,-9]],3,'Factor completely: ')],
+[Q('Ana factored x^2 − x − 6 as (x − 3)(x − 2) because 3 × 2 = 6. Is Ana correct?',['Yes, because 3 × 2 = 6.','Yes, because both numbers are negative, like the middle term.','No, because (x − 3)(x − 2) expands to x^2 − 5x + 6, not x^2 − x − 6.','No, because 3 + 2 should equal 6.'],2,'Expanding (x − 3)(x − 2) gives x^2 − 5x + 6, which is not x^2 − x − 6. The third term is negative (−), so the factors must have opposite signs: the pair 3 and 2 has a difference of 1, and the bigger factor, 3, takes the sign of the middle term (−). The answer is (x − 3)(x + 2).',{0:'The product alone is not enough. Expanding (x − 3)(x − 2) gives x^2 − 5x + 6.',1:'The third term (−6) is negative, so the factors must have opposite signs. They cannot both be negative.',3:'No pair has to add up to 6. With a negative third term, the difference of the pair (3 − 2 = 1) must equal the number in the middle term.'}),
+F(-1,-6,[[-3,-2],[3,2],[-3,2],[3,-2]],2,'Ana factored x^2 − x − 6 as (x − 3)(x − 2), which is not correct. Factor ')],
+[Q('Leo factored x^2 + 2x − 15 as (x − 5)(x + 3). Is Leo correct?',['Yes, because (−5)(3) = −15.','Yes, because the factors have opposite signs.','No, because (x − 5)(x + 3) expands to x^2 − 2x − 15, so the middle term is −2x, not +2x.','No, because the last term should be +15.'],2,'Expanding (x − 5)(x + 3) gives x^2 − 2x − 15. The middle term is −2x, not +2x. The correct factorization is (x + 5)(x − 3).',{0:'The product is right, but the sum must be +2, and −5 + 3 = −2.',1:'Opposite signs are right, but −5 and 3 add to −2, not +2.',3:'The last term is already −15, which is correct. The middle term is the problem.'}),
+Q('For which positive values of k can x^2 + kx + 12 be factored using integers?',['k = 13, 8, or 7','k = 12, 6, or 4','k = 13 or 7 only','k = 1, 2, 3, 4, 6, or 12'],0,'The pairs with a product of 12 are 1 and 12, 2 and 6, 3 and 4. Their sums are 13, 8, and 7, so k = 13, 8, or 7.',{1:'Those numbers come from the pairs. Add each pair to get k.',2:'You missed the pair 2 and 6, which gives 8.',3:'List the pairs with a product of 12, then add each pair. The sums are the values of k.'}),
+Q('x^2 + ___x − 18 factors as (x + 6)(x − 3). Find the missing coefficient.',['3','−3','9','18'],0,'(x + 6)(x − 3) = x^2 − 3x + 6x − 18 = x^2 + 3x − 18, so the missing coefficient is 3.',{1:'Combine −3x and +6x to get +3x.',2:'6 + 3 = 9 is not the middle term. Combine 6x and −3x.',3:'18 is the constant term. The middle term is 6x − 3x = 3x.'}),
+Q('Mia factored 4x^2 − 36 as (2x + 6)(2x − 6). Noel factored it as 4(x + 3)(x − 3). Whose answer is completely factored?',['Mia, because each factor is a binomial.','Noel, because Mia’s factors 2x + 6 and 2x − 6 each still have a common factor of 2.','Both, because both expand to 4x^2 − 36.','Neither, because 4x^2 − 36 cannot be factored.'],1,'Mia’s factors each still have a common factor of 2: 2(x + 3) · 2(x − 3) = 4(x + 3)(x − 3). Noel’s answer cannot be factored further.',{0:'Each factor is a binomial, but 2x + 6 and 2x − 6 still share a common factor of 2.',2:'Both are equal, but “completely factored” means no common factor is left.',3:'4x^2 − 36 = 4(x^2 − 9), so it can be factored.'}),
+Q('Ana says 4x^2 + 12x + 25 is a perfect square trinomial because 4x^2 = (2x)^2 and 25 = 5^2. Is she correct?',['Yes, because the first and last terms are perfect squares.','Yes, because 12x is between 2x and 5.','No, because the middle term should be 2(2x)(5) = 20x, not 12x.','No, because 25 is not a perfect square.'],2,'A perfect square trinomial needs a middle term of 2(2x)(5) = 20x, but the middle term is 12x.',{0:'Square first and last terms are not enough. The middle term must be 2(2x)(5) = 20x.',1:'There is no such rule. Compare the middle term with 2(2x)(5).',3:'25 = 5^2, so it is a perfect square.'})]
+];
+
+let Qs,i,score,missed,locked;
+const show=id=>['notes','quiz','res'].forEach(s=>$('#'+s).hidden=s!==id);
+const build=()=>G.flatMap(g=>sh(g)).map(q=>({...q,o:sh(q.o.map((x,k)=>({...x,ok:k===q.a})))}));
+function start(list){Qs=list||build();i=0;score=0;missed=[];show('quiz');render()}
+function render(){const q=Qs[i];locked=false;
+  $('#bar').style.width=(i/Qs.length*100)+'%';
+  $('#cnt').textContent=`Question ${i+1} of ${Qs.length}`;$('#sc').textContent=`Score: ${score}`;
+  $('#q').innerHTML=fmt(q.q);const box=$('#opts');box.innerHTML='';
+  q.o.forEach((o,k)=>{const b=document.createElement('button');b.className='opt';
+    b.innerHTML=`<b>${'ABCD'[k]}</b><span>${fmt(o.t)}</span>`;b.onclick=()=>pick(k,b);box.appendChild(b)});
+  $('#fb').hidden=true;$('#next').hidden=true;window.scrollTo(0,0)}
+function pick(k,b){if(locked)return;locked=true;const q=Qs[i],o=q.o[k],fb=$('#fb');
+  document.querySelectorAll('.opt').forEach((x,n)=>{x.disabled=true;if(q.o[n].ok)x.classList.add('ok')});
+  if(o.ok){score++;fb.className='ok';fb.innerHTML='<strong>✓ Correct!</strong> '+fmt(q.e)}
+  else{b.classList.add('bad');missed.push({q,pick:o.t});fb.className='bad';
+    fb.innerHTML='<strong>✗ Not quite.</strong> '+(o.f?fmt(o.f):'')+'<br><br><strong>Correct answer:</strong> '+fmt(q.o.find(x=>x.ok).t)+'<br>'+fmt(q.e)}
+  $('#sc').textContent=`Score: ${score}`;fb.hidden=false;
+  const n=$('#next');n.textContent=i===Qs.length-1?'See results':'Next';n.hidden=false;
+  $('#bar').style.width=((i+1)/Qs.length*100)+'%';fb.scrollIntoView({block:'nearest',behavior:'smooth'})}
+$('#next').onclick=()=>{if(i<Qs.length-1){i++;render()}else results()};
+function results(){show('res');const t=Qs.length,p=Math.round(score/t*100);
+  $('#rs').textContent=`${score} / ${t} (${p}%)`;
+  $('#rm').textContent=p===100?'Perfect! Every answer was correct.':p>=75?'Great work! Review the few items you missed below.':p>=50?'Good effort. Re-read the notes, then retry your missed items.':'Keep practicing. Go through the notes again and try once more.';
+  $('#retry').hidden=!missed.length;
+  const ml=$('#ml');ml.hidden=!missed.length;
+  ml.innerHTML=missed.length?'<h2 style="margin-top:0">Items to review</h2>'+missed.map(m=>`<div class="mi"><div><strong>${fmt(m.q.q)}</strong></div><div><small>Your answer:</small> ${fmt(m.pick)}</div><div><small>Correct answer:</small> ${fmt(m.q.o.find(x=>x.ok).t)}</div><div><small>${fmt(m.q.e)}</small></div></div>`).join(''):'';
+  window.scrollTo(0,0)}
+$('#go').onclick=()=>start();
+$('#again').onclick=()=>start();
+$('#retry').onclick=()=>start(missed.map(m=>({...m.q,o:sh(m.q.o)})));
+$('#rn').onclick=()=>{show('notes');window.scrollTo(0,0)};
+const root=document.documentElement;
+try{const s=localStorage.getItem('m8theme');if(s)root.dataset.theme=s}catch(e){}
+$('#theme').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+  const t=dark?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('m8theme',t)}catch(e){}};
+</script>
+</body>
+</html>
